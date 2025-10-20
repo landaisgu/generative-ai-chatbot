@@ -1,0 +1,5 @@
+{
+  "name": "Generative AI Chatbot",
+  "description": "A sleek and responsive chatbot interface built with React, TypeScript, and Tailwind CSS, powered by the Google Gemini API for real-time, streaming conversations.",
+  "requestFramePermissions": []
+}
